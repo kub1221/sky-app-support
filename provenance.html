@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>撮影と記録について | sky archive</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#08090a;color:#f5f4f0;font:16px/2 system-ui,"Hiragino Kaku Gothic ProN",sans-serif;letter-spacing:.025em;overflow-wrap:anywhere}
+main,header,footer{width:min(88%,760px);margin:auto}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{padding:30px 0;font-size:14px}
+.brand{font:300 19px/1.3 "Helvetica Neue",Arial,sans-serif;letter-spacing:.29em}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.35em;text-decoration-color:#878982}
+a:hover{color:white;text-decoration-color:currentColor}
+a:focus-visible,summary:focus-visible{outline:2px solid #dcdfed;outline-offset:5px}
+nav a{color:#afb1b4;text-decoration:none;padding:7px 0}
+nav a[aria-current]{color:white;border-bottom:1px solid}
+.intro{padding:clamp(48px,8vw,105px) 0 50px}
+.num,.eyebrow{font:12px/1.6 "Helvetica Neue",Arial,sans-serif;color:#bdbfbe;letter-spacing:.16em}
+h1,h2{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif;line-height:1.5;font-weight:400;letter-spacing:.06em;text-wrap:balance}
+h1{margin:14px 0 24px;font-size:clamp(25px,6.6vw,42px)}
+h2{margin:0 0 .75em;font-size:clamp(20px,4.9vw,25px)}
+p{color:#cccdd0;margin:0 0 1em}
+p:last-child{margin:0}
+section{display:grid;grid-template-columns:12% 1fr;border-top:1px solid #323435;padding:38px 0 44px}
+.num{padding-top:9px;font-variant-numeric:tabular-nums}
+details{border-top:1px solid #333537;margin-top:24px;font-size:15px}
+summary{padding:15px 0;cursor:pointer}
+footer{font-size:14px;color:#b8babd}
+footer{flex-wrap:wrap;border-top:1px solid #323435;padding:24px 0 60px}
+article:lang(en){line-height:1.75;letter-spacing:.01em}
+:lang(en) h1,:lang(en) h2{letter-spacing:0;font-family:Georgia,serif}
+@media(max-width:560px){section{display:block;padding:30px 0}.num{display:block;padding:0;margin-bottom:10px}body{font-size:15px;line-height:1.95}header{padding:18px 0}.brand{font-size:16px}.intro{padding:48px 0 34px}nav{gap:12px}}
+@media print{body{background:white}*{color:black!important}nav{display:none}section{break-inside:avoid}}
+</style>
+<header><span class="brand">sky archive</span><nav aria-label="言語 / Language"><a href="#ja" lang="ja" aria-current="true">日本語</a><a href="#en" lang="en">EN</a></nav></header>
+<main>
+<article id="ja" lang="ja">
+<div class="intro">
+<div class="eyebrow" lang="en">RECORDING &amp; PROVENANCE</div>
+<h1>撮影と記録について</h1>
+<p>空を見上げた場所で、地上にもカメラを向けます。<br>sky archive では、空と、その下に広がる風景を一組の映像として残しています。空だけの作品もあります。</p>
+</div>
+<section><span class="num">01</span><div>
+<h2>撮影の最初の数秒</h2>
+<p>記録システムを使う撮影で、カメラが最初に映すのは、スマートフォンに表示したQRコードです。撮影用に開発したアプリ「Sky Logger」が、現地で時刻や位置情報を記録し、QRコードを作ります。</p>
+<p>そのまま録画を続け、スマートフォンをレンズの前から外します。QRコードと目の前の風景が、ひとつの映像に続けて収まります。</p>
+</div></section>
+<section><span class="num">02</span><div>
+<h2>撮影記録のハッシュ値</h2>
+<p>Sky Logger は、時刻や位置情報などの撮影データから「ハッシュ値」と呼ばれる64文字の英数字を作ります。QRコードには、この値が撮影IDと一緒に入っています。</p>
+<p>計算に使う情報が少しでも変わると、通常はまったく違う値になります。映像そのものは計算に使わないため、映像の変更は検出できません。</p>
+</div></section>
+<section><span class="num">03</span><div>
+<h2>撮影原本の保管</h2>
+<p>アプリでご覧いただく映像は、撮影した素材から一部を選び、色や再生速度などを調整して仕上げています。</p>
+<p>撮影原本（Blackmagic RAW／BRAW）は、制作側で保管しています。</p>
+<details><summary>初期の作品「Genesis」について</summary><p>記録システムの導入前に撮影した初期作品には、撮影時のQRコードや公開台帳への登録がありません。これらの作品も撮影原本を保管しています。</p></details>
+</div></section>
+<section><span class="num">04</span><div>
+<h2>公開している記録</h2>
+<p>撮影IDとハッシュ値を、GitHubとFirestoreの2か所に公開しています。どなたでも、撮影IDごとに両方のハッシュ値を見比べることができます。</p>
+<p><a href="https://github.com/kub1221/sky-logger-hashes#readme">公開記録と確認方法を見る（GitHub）<span aria-hidden="true"> ↗</span></a></p>
+</div></section>
+</article>
+<article id="en" lang="en">
+<div class="intro"><div class="eyebrow">SKY ARCHIVE</div>
+<h1>Recording &amp; provenance</h1>
+<p>Where we look up at the sky, we also turn the camera toward the ground. Each pair of films brings together the sky and the landscape beneath it. Some works show the sky alone.</p></div>
+<section><span class="num">01</span><div><h2>The first few seconds</h2>
+<p>For shoots using our logging system, the camera first records a QR code on a phone. Sky Logger, an app we developed for filming, records details such as the time and location. It then generates the QR code.</p>
+<p>We move the phone out of the frame while the camera keeps rolling. The code and the scene appear in one continuous take.</p></div></section>
+<section><span class="num">02</span><div><h2>The recording hash</h2>
+<p>Sky Logger calculates a 64-character code called a hash from details such as the time and location. The QR code contains this hash and the recording ID.</p>
+<p>Even a small change to those details will usually produce a very different hash. The hash covers the recording details, so it cannot detect changes to the footage itself.</p>
+</div></section>
+<section><span class="num">03</span><div><h2>Camera originals</h2>
+<p>For the app, we select an excerpt from each take and adjust elements such as color and playback speed.</p>
+<p>We keep the original Blackmagic RAW (BRAW) files.</p>
+<details><summary>Early works from Genesis</summary><p>We keep the originals of these early films. They predate our logging system and have no on-camera QR code or public log entry.</p></details></div></section>
+<section><span class="num">04</span><div>
+<h2>Public records</h2>
+<p>We publish the recording ID and hash on GitHub and in Firestore. Anyone can check whether the two hashes match for a given recording ID.</p>
+<p><a href="https://github.com/kub1221/sky-logger-hashes#readme">View the records and instructions on GitHub<span aria-hidden="true"> ↗</span></a></p>
+</div></section>
+</article>
+</main>
+<footer><a href="support.html" id="contact">お問い合わせ</a></footer>
+<script>
+function showLanguage(){
+ const en=location.hash==='#en';
+ document.documentElement.lang=en?'en':'ja';
+ document.title=(en?'Recording & provenance':'撮影と記録について')+' | sky archive';
+ for(const article of document.querySelectorAll('article'))article.hidden=article.id!==document.documentElement.lang;
+ for(const a of document.querySelectorAll('nav a')){
+ if(a.lang===document.documentElement.lang)a.setAttribute('aria-current','true');
+ else a.removeAttribute('aria-current');
+ }
+ document.querySelector('#contact').textContent=en?'Contact':'お問い合わせ';
+ window.scrollTo(0,0);
+}
+showLanguage();
+window.addEventListener('hashchange',showLanguage);
+</script>
+</html>
