@@ -42,7 +42,7 @@ a:hover,a:hover svg{color:#fff}
 <h1>ABOUT</h1>
 <div class="links">
 <a id="method" href="provenance.html"><span id="methodName">撮影と記録について</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11"/></svg></a>
-<a id="work" hidden rel="noreferrer" referrerpolicy="no-referrer"><span id="workName">この作品の撮影記録</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11"/></svg></a>
+<a id="work" hidden rel="noreferrer" referrerpolicy="no-referrer"><span id="workName">この映像の撮影記録</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11"/></svg></a>
 </div>
 </main>
 <footer><a href="https://kub1221.github.io/sky-app-support/privacy.html" lang="en">Privacy Policy<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11"/></svg></a></footer>
@@ -57,7 +57,7 @@ function render(){
   const lang = en?'en':'ja';
   document.documentElement.lang=lang;
   el('methodName').textContent=en?'How we film and keep records':'撮影と記録について';
-  el('workName').textContent=en?'Records for this work':'この作品の撮影記録';
+  el('workName').textContent=en?'Records for this film':'この映像の撮影記録';
   el('method').href='provenance.html'+(en?'#en':'');
   const sky=p.get('skyId'), ground=p.get('groundId');
   const valid=p.getAll('skyId').length===1 && uuid.test(sky||'') &&
